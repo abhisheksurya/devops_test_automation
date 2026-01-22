@@ -1,0 +1,26 @@
+# Python Automation Testing Dependencies
+# Install with: pip install -r requirements.txt
+
+# Core Testing Framework
+pytest>=7.4.0
+pytest-html>=4.1.0
+pytest-xdist>=3.5.0
+
+# Selenium WebDriver
+selenium>=4.15.0
+webdriver-manager>=4.0.1
+
+# HTTP/API Testing
+requests>=2.31.0
+httpx>=0.25.0
+
+# Data Handling
+python-dotenv>=1.0.0
+PyYAML>=6.0.1
+jsonschema>=4.20.0
+
+# Reporting
+allure-pytest>=2.13.0
+
+# Utilities
+faker>=22.0.0
